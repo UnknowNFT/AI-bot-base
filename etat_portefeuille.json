@@ -1,6 +1,6 @@
 {
   "capital": 27.041642435146468,
-  "position_ouverte": false,
-  "prix_entree": null,
-  "date_entree": "2026-11-25"
+  "position_ouverte": true,
+  "prix_entree": 3639.60009765625,
+  "date_entree": "2026-11-27"
 }
